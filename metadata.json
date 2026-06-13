@@ -1,0 +1,6 @@
+{
+  "name": "Love Dice",
+  "description": "A beautiful, modern, multilingual relationship app that helps couples improve communication and intimacy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Love Dice",
+  "short_name": "Love Dice",
+  "description": "A relationship app that helps couples improve communication and intimacy.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ec4899",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
